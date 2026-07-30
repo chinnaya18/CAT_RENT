@@ -1,0 +1,6 @@
+logging:
+  level:
+    root: INFO
+    com.catrent: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.springframework.security: DEBUG
